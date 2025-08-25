@@ -1,0 +1,18 @@
+# python modules
+mysqlclient
+dnspython
+prettytable
+pysubnettree
+psutil
+urllib3
+idna
+tqdm
+ipaddress
+python-dotenv
+boto3
+requests
+colorama
+
+# beget module
+git+https://github.com/LTD-Beget/openapi-auth-python.git
+git+https://github.com/LTD-Beget/openapi-vps-python.git
